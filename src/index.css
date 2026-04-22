@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-primary-light: #1e293b;
+  --color-accent: #fbbf24;
+  --color-accent-hover: #d97706;
+
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-primary text-slate-100 font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading font-extrabold;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 transition-all duration-300 hover:border-accent hover:bg-white/10 hover:-translate-y-2;
+  }
+  .btn-primary {
+    @apply bg-accent text-primary px-8 py-3 rounded-lg font-bold transition-all hover:scale-105 hover:bg-accent-hover;
+  }
+  .btn-outline {
+    @apply border-2 border-white/10 text-white px-8 py-3 rounded-lg font-bold transition-all hover:scale-105 hover:border-accent;
+  }
+}
+
+.reveal {
+  @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+}
+
+.reveal.active {
+  @apply opacity-100 translate-y-0;
+}
