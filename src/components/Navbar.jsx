@@ -25,8 +25,8 @@ const Navbar = () => {
               {item}
             </a>
           ))}
-          <Link to="/admin" className="bg-accent text-primary px-6 py-2 rounded-full font-bold hover:bg-accent-hover transition-all hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(251,191,36,0.3)]">
-            Admin Login
+          <Link to="/login" className="bg-accent text-primary px-6 py-2 rounded-full font-bold hover:bg-accent-hover transition-all hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(251,191,36,0.3)]">
+            Login
           </Link>
         </div>
       </div>
